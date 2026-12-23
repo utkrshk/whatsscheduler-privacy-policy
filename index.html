@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Privacy Policy — Scheduler Pro</title>
-  <meta name="description" content="How Scheduler Pro handles your data: what it stores on your device, what it sends, and to whom." />
+  <meta name="description" content="Scheduler Pro 1.26.1 privacy policy: location variables, AI replies, backups, advertising, Recover, Save Status, WA Web, retention and deletion requests." />
   <meta name="color-scheme" content="light dark" />
   <meta name="theme-color" content="#0B5F55" media="(prefers-color-scheme: light)" />
   <meta name="theme-color" content="#0A1614" media="(prefers-color-scheme: dark)" />
@@ -330,6 +330,14 @@
       .layout { display: block; margin: 0; }
       .card, .notice { box-shadow: none; break-inside: auto; margin-bottom: 12px; }
     }
+
+    .card h3 { margin: 24px 0 10px; font-size: 19px; line-height: 1.4; }
+    .request-box { padding: 18px 20px; background: var(--surface-2); border: 1px solid var(--border); border-radius: 12px; }
+    .request-box h3 { margin-top: 0; }
+    .request-link { display: inline-block; max-width: 100%; padding: 12px 18px; background: #0B5F55; color: #FFFFFF; border-radius: 10px; font-weight: 600; text-decoration: none; overflow-wrap: anywhere; }
+    .request-link:hover { background: #084A42; color: #FFFFFF; }
+    .request-link:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+    .anchor-alias { display: block; height: 0; scroll-margin-top: 20px; }
   </style>
 </head>
 <body>
@@ -350,8 +358,9 @@
       <h1>Privacy Policy</h1>
       <p class="lede">What Scheduler Pro keeps on your phone, what it sends over the network, and to whom.</p>
       <div class="meta">
-        <span class="pill"><span class="dot" aria-hidden="true"></span>Last updated <b>25 September 2026</b></span>
-        <span class="pill">Effective <b>21 September 2026</b></span>
+        <span class="pill"><span class="dot" aria-hidden="true"></span>Last updated <b><time datetime="2026-12-23">23 December 2026</time></b></span>
+        <span class="pill">Effective <b><time datetime="2026-12-23">23 December 2026</time></b></span>
+        <span class="pill">Release <b>1.26.1 (96)</b></span>
       </div>
     </div>
   </header>
@@ -363,20 +372,23 @@
         <ol>
           <li><a href="#the-short-version"><span class="toc-num">1</span><span class="toc-label">The short version</span></a></li>
           <li><a href="#who-this-policy-is-from"><span class="toc-num">2</span><span class="toc-label">Who this policy is from</span></a></li>
-          <li><a href="#what-the-app-stores-and-where"><span class="toc-num">3</span><span class="toc-label">What the App stores, and where</span></a></li>
-          <li><a href="#what-we-do-not-collect"><span class="toc-num">4</span><span class="toc-label">What we do not collect</span></a></li>
-          <li><a href="#network-use"><span class="toc-num">5</span><span class="toc-label">Network use, and the AI provider you choose</span></a></li>
-          <li><a href="#advertising"><span class="toc-num">6</span><span class="toc-label">Advertising</span></a></li>
-          <li><a href="#google-account-and-drive-backup"><span class="toc-num">7</span><span class="toc-label">Google account and Drive backup</span></a></li>
-          <li><a href="#accessibility-service-what-it-does-and-does-not-do"><span class="toc-num">8</span><span class="toc-label">Accessibility Service — what it does and does not do</span></a></li>
-          <li><a href="#notification-access-what-auto-reply-reads"><span class="toc-num">9</span><span class="toc-label">Notification access — what auto-reply reads</span></a></li>
-          <li><a href="#your-device-pin-if-you-enable-auto-unlock"><span class="toc-num">10</span><span class="toc-label">Your device PIN, if you enable auto-unlock</span></a></li>
-          <li><a href="#voice-typing-and-the-microphone"><span class="toc-num">11</span><span class="toc-label">Voice typing and the microphone</span></a></li>
-          <li><a href="#other-permissions"><span class="toc-num">12</span><span class="toc-label">Other permissions</span></a></li>
-          <li><a href="#children"><span class="toc-num">13</span><span class="toc-label">Children</span></a></li>
-          <li><a href="#third-party-libraries-and-services"><span class="toc-num">14</span><span class="toc-label">Third-party libraries and services</span></a></li>
-          <li><a href="#your-control-and-how-to-reach-us"><span class="toc-num">15</span><span class="toc-label">Your control, and how to reach us</span></a></li>
-          <li><a href="#changes-to-this-policy"><span class="toc-num">16</span><span class="toc-label">Changes to this policy</span></a></li>
+          <li><a href="#what-the-app-stores-and-where"><span class="toc-num">3</span><span class="toc-label">What the App stores, and retention</span></a></li>
+          <li><a href="#location-variables"><span class="toc-num">4</span><span class="toc-label">Location variables and device conditions</span></a></li>
+          <li><a href="#network-use"><span class="toc-num">5</span><span class="toc-label">Network use and AI replies</span></a></li>
+          <li><a href="#advertising"><span class="toc-num">6</span><span class="toc-label">Advertising and consent</span></a></li>
+          <li><a href="#google-account-and-drive-backup"><span class="toc-num">7</span><span class="toc-label">Google account and backups</span></a></li>
+          <li><a href="#accessibility-service-what-it-does-and-does-not-do"><span class="toc-num">8</span><span class="toc-label">Accessibility service</span></a></li>
+          <li><a href="#notification-access-what-auto-reply-reads"><span class="toc-num">9</span><span class="toc-label">Notification access and Auto-reply</span></a></li>
+          <li><a href="#your-device-pin-if-you-enable-auto-unlock"><span class="toc-num">10</span><span class="toc-label">Your PIN and optional auto-unlock</span></a></li>
+          <li><a href="#voice-typing-and-the-microphone"><span class="toc-num">11</span><span class="toc-label">Voice typing, microphone and camera</span></a></li>
+          <li><a href="#recover"><span class="toc-num">12</span><span class="toc-label">Recover: captured chats and media</span></a></li>
+          <li><a href="#save-status"><span class="toc-num">13</span><span class="toc-label">Save Status</span></a></li>
+          <li><a href="#wa-web"><span class="toc-num">14</span><span class="toc-label">WA Web and linked accounts</span></a></li>
+          <li><a href="#other-permissions"><span class="toc-num">15</span><span class="toc-label">Permissions and notification controls</span></a></li>
+          <li><a href="#children"><span class="toc-num">16</span><span class="toc-label">Children</span></a></li>
+          <li><a href="#third-party-libraries-and-services"><span class="toc-num">17</span><span class="toc-label">Service providers, security and this website</span></a></li>
+          <li><a href="#your-control-and-how-to-reach-us"><span class="toc-num">18</span><span class="toc-label">Your control and data deletion requests</span></a></li>
+          <li><a href="#changes-to-this-policy"><span class="toc-num">19</span><span class="toc-label">Changes to this policy</span></a></li>
         </ol>
       </details>
     </nav>
@@ -384,600 +396,225 @@
     <main>
       <aside class="notice" aria-label="About this version">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 11v5.5M12 7.6v.1"/></svg>
-        <p>This app was previously published as <strong>WhatsScheduler
-Pro</strong>. It is the same app, package name
-<code>com.whatsscheduler.pro</code>, and this policy replaces the version
-dated 7 August 2026. The substantive changes are the new §6
-(advertising) and §7 (Google account and Drive backup), and the rewritten
-§5 — please read those even if you have read this policy before. The
-update of 23 September 2026 changes §6 to describe the ads shown inside
-the App’s screens, which replaced the banner along the bottom, and adds
-to §7 what else a backup carries and what a restore does with it. The
-update of 25 September 2026 changes §6 again: it adds the banner ads
-shown across the top of the Custom Group editor and of a message’s
-delivery report and at the foot of the Settings screen, and there is now
-one ad within Settings rather than three.</p>
+        <p>Updated for <strong>Scheduler Pro 1.26.1 (96)</strong>. This revision explains optional location variables and background access, expanded Auto-reply, Recover, Save Status, WA Web, advertising diagnostics, backup content and data deletion. <a href="#your-control-and-how-to-reach-us">Go directly to deletion controls or submit a request.</a></p>
       </aside>
 
       <section class="card card-lead" id="the-short-version" aria-labelledby="the-short-version-h">
         <h2 id="the-short-version-h"><span class="sec-num">1</span><span>The short version</span></h2>
-<p>Scheduler Pro is built so that what you write, who you write it to,
-and what you attach never leaves your phone.</p>
+<p>Scheduler Pro stores your schedules, reply rules and settings on your device. Some features also transfer data to the recipients or services you choose, and the App includes advertising from Google AdMob.</p>
 <ul>
-<li>There is <strong>no account and no sign-up</strong> to use the app.
-You can sign in to Google if — and only if — you want the optional Drive
-backup (§7).</li>
-<li>We operate <strong>no servers of our own</strong>. There is nowhere
-for us to send your data, and we could not read it if we wanted to.</li>
-<li>We collect <strong>no analytics and no telemetry</strong> — no usage
-statistics, no crash reports, no event logs.</li>
-<li>Your scheduled messages, contacts, attachments, auto-reply rules and
-settings are stored <strong>in this app’s private storage on your
-device</strong>.</li>
-<li><strong>The app shows ads.</strong> They are served by Google AdMob,
-and to choose an ad Google’s Mobile Ads SDK reads your device’s
-<strong>advertising ID</strong>. This is the one part of the app that
-shares anything with a third party for its own purposes, it is described
-in full in §6, and in the EEA and UK you are asked before any of it
-happens.</li>
-<li>The app’s outbound network requests are: to the <strong>AI
-provider</strong> you configure (§5), to <strong>Google’s ad
-servers</strong> (§6), to <strong>Google Drive</strong> if you turn
-backup on (§7), and to your device’s own <strong>speech
-recognizer</strong> if you use voice typing (§11). There are no
-others.</li>
+  <li><strong>Messaging:</strong> scheduled messages, timed message series and automatic replies send the text and attachments you configure through Regular WA, WA Copy or WA Business. Content goes to the recipients you select.</li>
+  <li><strong>Optional features:</strong> AI replies send message text to your configured AI provider; Drive backup uploads selected App data to your Google account; location variables insert your current coordinates or address; WA Web connects linked accounts to WA services.</li>
+  <li><strong>Local recovery and saving:</strong> Recover retains captured notifications and copies of supported media; Save Status retains viewed photo and video status. Their private copies are stored on your device, subject to the controls below.</li>
+  <li><strong>Advertising:</strong> Google's advertising and consent components process technical, identifier, interaction and diagnostic data. Not operating our own message server does not mean that no data leaves your device.</li>
+  <li><strong>Your choices:</strong> permissions, reply rules, location variables, AI, backup, recovery and media access have separate controls. Turning off a feature does not automatically delete information already saved or transferred.</li>
 </ul>
-<p>Everything below is the detail behind those statements.</p>
+<p>You do not create a Scheduler Pro account. You may use existing Google and WA accounts for the optional features described below. <a href="#your-control-and-how-to-reach-us">Deletion controls and a direct privacy-request contact</a> are available without reinstalling the App.</p>
       </section>
       <section class="card" id="who-this-policy-is-from" aria-labelledby="who-this-policy-is-from-h">
         <h2 id="who-this-policy-is-from-h"><span class="sec-num">2</span><span>Who this policy is from</span></h2>
-<p><strong>UTK Apps</strong> (“we”, “us”) publishes the Android
-application <strong>Scheduler Pro</strong> (the “App”), package name
-<code>com.whatsscheduler.pro</code>. This policy covers the App
-only.</p>
+<p><strong>UTK Apps</strong> publishes <strong>Scheduler Pro</strong> (the “App”), Android package <code>com.whatsscheduler.pro</code>. The App was previously published as WhatsScheduler Pro.</p>
+<p>This policy describes release <strong>1.26.1 (96)</strong>, its optional integrations, and this policy website. For privacy questions or deletion requests, contact <a href="mailto:utkapps.dev@gmail.com">utkapps.dev@gmail.com</a>.</p>
+<p>We do not operate a dedicated server that receives your scheduled messages, private backups or recovered content. The App communicates with the services described in this policy. If you choose to email us, we receive your email address, message and any information you include, and use them to respond and manage your request.</p>
       </section>
       <section class="card" id="what-the-app-stores-and-where" aria-labelledby="what-the-app-stores-and-where-h">
-        <h2 id="what-the-app-stores-and-where-h"><span class="sec-num">3</span><span>What the App stores, and where</span></h2>
-<p>All of the following is stored <strong>on your device</strong>, in
-the App’s own private storage. None of it is transmitted to us, because
-we have no servers to transmit it to.</p>
+        <h2 id="what-the-app-stores-and-where-h"><span class="sec-num">3</span><span>What the App stores, and retention</span></h2>
+<p>The App uses private on-device databases, preferences, files and browser storage. Depending on the feature, these may contain:</p>
 <div class="table-wrap"><table>
-<thead>
-<tr class="header">
-<th>What</th>
-<th>Where it is stored</th>
-<th>Why</th>
-</tr>
-</thead>
+<thead><tr><th>Data</th><th>Purpose and storage</th><th>Retention and transfers</th></tr></thead>
 <tbody>
-<tr class="odd">
-<td data-label="What">Scheduled messages: recipients, message
-text, chosen time, repeat and time-zone settings</td>
-<td data-label="Where it is stored">On-device database</td>
-<td data-label="Why">To send them at the time you chose</td>
-</tr>
-<tr class="even">
-<td data-label="What">References to attachments you pick</td>
-<td data-label="Where it is stored">On-device database</td>
-<td data-label="Why">To attach them to a scheduled send</td>
-</tr>
-<tr class="odd">
-<td data-label="What">Auto-reply rules: names, keywords, reply
-text, targets, cooldowns</td>
-<td data-label="Where it is stored">On-device database</td>
-<td data-label="Why">To match and answer incoming messages</td>
-</tr>
-<tr class="even">
-<td data-label="What">Recent conversation turns (sender, message
-text, timestamps)</td>
-<td data-label="Where it is stored">On-device database</td>
-<td data-label="Why">Auto-reply cooldowns,
-reply-once-per-conversation, and AI context if you enable it</td>
-</tr>
-<tr class="odd">
-<td data-label="What">Contacts you select as recipients (name
-and number), and your own Custom Groups</td>
-<td data-label="Where it is stored">On-device database</td>
-<td data-label="Why">So a schedule knows who to send to</td>
-</tr>
-<tr class="even">
-<td data-label="What">Names of WhatsApp group chats the App has
-seen a notification from</td>
-<td data-label="Where it is stored">On-device database</td>
-<td data-label="Why">Groups cannot otherwise be selected — see
-§9</td>
-</tr>
-<tr class="odd">
-<td data-label="What">App settings and preferences</td>
-<td data-label="Where it is stored">On-device preferences</td>
-<td data-label="Why">To remember your choices</td>
-</tr>
-<tr class="even">
-<td data-label="What">Your Google account’s email address, name
-and profile-photo URL — <strong>only if you sign in for backup</strong>
-(§7)</td>
-<td data-label="Where it is stored">On-device preferences</td>
-<td data-label="Why">To show you which account backups are
-going to. <strong>No access token is ever stored</strong> — one is
-requested at the moment it is used and discarded.</td>
-</tr>
-<tr class="odd">
-<td data-label="What">Your AI provider API key</td>
-<td data-label="Where it is stored"><strong>Encrypted</strong>, Android
-Keystore</td>
-<td data-label="Why">To authenticate to the provider you
-chose</td>
-</tr>
-<tr class="even">
-<td data-label="What">Your device PIN — <strong>only if you
-enable auto-unlock</strong></td>
-<td data-label="Where it is stored"><strong>Encrypted</strong>, Android
-Keystore</td>
-<td data-label="Why">To unlock the screen at send time — see
-§10</td>
-</tr>
-</tbody>
-</table></div>
-<p><strong>Retention.</strong> It stays until you delete it. Deleting a
-scheduled message, rule or group removes it. Clearing the App’s storage,
-or uninstalling the App, removes all of it. Recorded conversation turns
-are additionally purged automatically after <strong>7 days</strong> by a
-periodic cleanup task, whether you delete anything or not.</p>
-<p><strong>Backup — please read this one.</strong> Three different
-things happen here, and we would rather be precise than reassuring:</p>
-<ul>
-<li><strong>Your two secrets are never backed up.</strong> Your AI
-provider key and your device PIN are explicitly <strong>excluded from
-Android cloud backup, from device-to-device transfer, and from the App’s
-own Drive backup</strong> (<code>backup_rules.xml</code>,
-<code>data_extraction_rules.xml</code>). They cannot leave the device
-even via the system.</li>
-<li><strong>The rest of the App’s data participates in Android’s normal
-backup.</strong> The App has Android auto-backup enabled, which means
-your schedules, the recipients you selected, your auto-reply rules and
-your settings may be backed up <strong>by Android</strong> to your own
-Google account, and restored when you set up a new device. That backup
-belongs to you and is governed by <a
-href="https://policies.google.com/privacy">Google’s privacy policy</a> —
-it does not come to us, and we cannot read it. If you would rather this
-did not happen, you can turn off backup for this app in your device’s
-backup settings.</li>
-<li><strong>The App’s own Drive backup is separate, and off until you
-switch it on.</strong> It is described in §7.</li>
-</ul>
-<p>We call this out because “nothing leaves your phone” would be a
-tidier sentence than the truth. What is true is that <strong>nothing
-about your messages, recipients or attachments is ever sent to
-us</strong>, and that the two things worth protecting most are locked to
-the device.</p>
+<tr><td data-label="Data">Scheduled text, recipients, attachments and series entries</td><td data-label="Purpose and storage">Local records and imported files for the times, repeats and sending app you choose.</td><td data-label="Retention and transfers">Retained until deleted; sent to chosen recipients. Optional Drive and Android backup may include eligible data.</td></tr>
+<tr><td data-label="Data">Auto-reply rules and saved Text replies</td><td data-label="Purpose and storage">Rule names, filters, targets, ignored senders, time limits, conditions, fallback choices, reply lists, formatting and delays.</td><td data-label="Retention and transfers">Retained until deleted, including disabled replies and content retained when switching reply modes. Rules are included in App Drive backups.</td></tr>
+<tr><td data-label="Data">Recent message and reply context</td><td data-label="Purpose and storage">Local conversation text, account/chat references and timestamps for reply processing and optional AI context.</td><td data-label="Retention and transfers">Scheduled for cleanup after seven days; Android may delay background cleanup. Selected recent text is sent to your AI provider when context is enabled.</td></tr>
+<tr><td data-label="Data">Per-sender reply state</td><td data-label="Purpose and storage">Counts, reply timestamps and ordered/random reply progress used to apply your limits.</td><td data-label="Retention and transfers">Kept locally as needed for the rule. This state has separate retention from recent conversation text and is not exported in App Drive backups.</td></tr>
+<tr><td data-label="Data">Selected contacts, chat titles and Custom Groups</td><td data-label="Purpose and storage">Names, phone numbers and available WA chat identifiers for choosing and verifying recipients.</td><td data-label="Retention and transfers">Saved recipient and group details can be included in schedules, rules and Drive backups.</td></tr>
+<tr><td data-label="Data">Google sign-in profile details</td><td data-label="Purpose and storage">Account email, display name and profile-photo URL to identify the backup account. Google handles sign-in and authorization.</td><td data-label="Retention and transfers">The App retains account-display details locally until sign-out or removal. It does not persist the access token as an App preference.</td></tr>
+<tr><td data-label="Data">AI settings and API key</td><td data-label="Purpose and storage">Provider, endpoint, model, prompt and context choices; the key is stored using Android Keystore-backed encrypted preferences.</td><td data-label="Retention and transfers">The key is excluded from backups, but is sent to your selected provider to authenticate requests. Clear it in AI provider settings.</td></tr>
+<tr><td data-label="Data">Optional device PIN</td><td data-label="Purpose and storage">Keystore-backed encrypted preferences for the auto-unlock feature.</td><td data-label="Retention and transfers">Excluded from backups. The sending automation uses it locally; remove it in Auto-unlock settings.</td></tr>
+<tr><td data-label="Data">Recover history and private media copies</td><td data-label="Purpose and storage">Captured incoming notifications, pictures and supported folder-media copies in separate private storage.</td><td data-label="Retention and transfers">Retained until you delete them; excluded from App and Android backups. See <a href="#recover">Recover</a>.</td></tr>
+<tr><td data-label="Data">Saved status and Gallery exports</td><td data-label="Purpose and storage">Private retained status copies and, when requested, separate files in your device Gallery.</td><td data-label="Retention and transfers">Private retained copies are excluded from backup. Gallery/exported copies remain until removed from their destination.</td></tr>
+<tr><td data-label="Data">WA Web account labels and sessions</td><td data-label="Purpose and storage">Separate local browser profiles, including cookies and linked-session information.</td><td data-label="Retention and transfers">Excluded from App backup and Android backup/device transfer. Remove accounts and unlink sessions as described under <a href="#wa-web">WA Web</a>.</td></tr>
+<tr><td data-label="Data">App preferences</td><td data-label="Purpose and storage">Language, theme, tab order, notification/sound choices and other feature settings.</td><td data-label="Retention and transfers">Stored locally. Eligible preferences may participate in Android backup; App Drive backup includes only its supported settings.</td></tr>
+</tbody></table></div>
+<p>Deleting an item, clearing App storage or uninstalling removes the applicable on-device data. <strong>It does not automatically delete Drive backups, Android backups, Gallery files, messages already sent, or data held by other services.</strong> Eligible Android backup data may return after reinstalling or restoring a device. See <a href="#your-control-and-how-to-reach-us">retention and deletion controls</a>.</p>
       </section>
-      <section class="card" id="what-we-do-not-collect" aria-labelledby="what-we-do-not-collect-h">
-        <h2 id="what-we-do-not-collect-h"><span class="sec-num">4</span><span>What we do not collect</span></h2>
-<p>To be explicit, the App does <strong>not</strong> collect, generate,
-transmit or store any of the following:</p>
+      <section class="card" id="location-variables" aria-labelledby="location-variables-h">
+        <h2 id="location-variables-h"><span class="sec-num">4</span><span>Location variables and device conditions</span></h2>
+<span id="what-we-do-not-collect" class="anchor-alias" aria-hidden="true"></span>
+<p><strong>Scheduler Pro accesses your location to insert your current coordinates or address into scheduled WA messages and automatic replies containing a location variable, including when the App is closed.</strong> The location in those messages is shared with the recipients you choose.</p>
 <ul>
-<li>An account, an email address, a username or a password <em>for
-us</em> — we have no accounts. (If you sign in to <em>your own</em>
-Google account for backup, see §7.)</li>
-<li>Your phone number, your IMEI, or an install identifier</li>
-<li>Location data of any kind</li>
-<li>Analytics, usage statistics, event logs, heat maps or session
-recordings</li>
-<li>Crash or diagnostic reports sent to us</li>
-<li>Your WhatsApp credentials — the App never signs in to WhatsApp and
-never sees them</li>
-<li>The contents of your WhatsApp conversations (see §8)</li>
+  <li>Location variables are optional. The App shows a location-use disclosure and asks for the relevant permission before setup continues. You can decline and use other message features.</li>
+  <li>Approximate location is supported. If you grant precise access, the returned fix may be precise. Sending a location-variable message while the App is closed requires the background access explained during setup.</li>
+  <li>A lookup is requested when a configured message or reply actually needs a location value. <strong>There is no continuous location-tracking subscription.</strong> Repeated configured sends or replies can perform separate lookups.</li>
+  <li>An address variable submits coordinates to Android's geocoding service for address lookup. The implementation may use an online provider; that provider's processing and retention are governed by its own terms.</li>
+  <li>Resolved Auto-reply text can be retained in recent conversation context. If that text contains coordinates or an address and you later use AI with context enabled, the location text can be included in the request to your AI provider.</li>
 </ul>
-<p><strong>One identifier is read, and we will not bury it:</strong> the
-<strong>Android advertising ID</strong>, by Google’s Mobile Ads SDK, in
-order to serve the ads described in §6. We never receive it, and it is
-never joined to anything else in this app. The App contains
-<strong>no analytics SDK, no crash-reporting service and no social
-SDK.</strong></p>
+<p>Auto-reply conditions can also check whether the screen is off or locked, Location is enabled, the phone is charging, silent mode or Do Not Disturb is active, or a Bluetooth device is connected. These are local eligibility checks. Checking “Location is enabled” is separate from obtaining coordinates for a location variable. Bluetooth permission, when needed, is used to check connection state.</p>
+<p>You can remove location variables or revoke location permission in Android settings. Revoking access can stop messages that need those variables; it does not remove location already included in sent messages, saved context or provider-held records.</p>
       </section>
       <section class="card" id="network-use" aria-labelledby="network-use-h">
-        <h2 id="network-use-h"><span class="sec-num">5</span><span>Network use, and the AI provider you choose</span></h2>
-<p>The App requests the <code>INTERNET</code> and
-<code>ACCESS_NETWORK_STATE</code> permissions. The full list of things
-it reaches over the network is:</p>
-<ol type="1">
-<li><strong>Checking whether you are online</strong>, using Android’s
-own connectivity APIs. This is a local question to the operating system;
-it sends nothing anywhere. It exists so a message that comes due with no
-connection is <em>held</em> rather than attempted and failed.</li>
-<li><strong>The AI provider you configured</strong> — described just
-below.</li>
-<li><strong>Google’s ad servers</strong>, for the ads in §6.</li>
-<li><strong>Google Drive</strong>, if and only if you have signed in and
-switched backup on (§7).</li>
-<li><strong>Your device’s own speech recognizer</strong>, if you use
-voice typing (§11) — which may or may not involve the network, as that
-section explains.</li>
-</ol>
-<p>There is nothing else, and in particular <strong>there is no
-call to any server of ours, because we have none.</strong></p>
-<p>If you enable AI auto-replies, then when a rule using AI matches an
-incoming message, the App sends to the provider <strong>you</strong>
-selected (OpenAI, Google Gemini, Anthropic, or any OpenAI-compatible
-endpoint you point it at):</p>
+        <h2 id="network-use-h"><span class="sec-num">5</span><span>Network use and AI replies</span></h2>
+<p>The App's network-enabled features include Google advertising and consent services, Google sign-in and Drive backup, the AI endpoint you configure, WA Web, and services used by your device for speech recognition or geocoding. Sending through installed WA apps and sharing/exporting content also transfers data to your chosen recipients or destination apps.</p>
+<p>When an AI rule matches, the App sends your selected provider:</p>
 <ul>
-<li>the incoming message text,</li>
-<li>your system prompt,</li>
-<li>optionally, recent messages from that same conversation as context
-(a setting you control),</li>
-<li>your API key, for authentication.</li>
+  <li>the incoming message text;</li>
+  <li>your system prompt and model/request settings;</li>
+  <li>recent message and reply text when you enable context; and</li>
+  <li>your API key for authentication, and the network information needed to make the request, such as your IP address.</li>
 </ul>
-<p>That request goes directly from your device to that provider. It does
-not pass through us. <strong>Once it reaches your provider, that
-provider’s privacy policy and data-retention practices apply, not
-ours</strong> — including whether they retain or train on the content.
-Please read the terms of whichever provider you choose. You are
-responsible for their charges.</p>
-<p>If you never enable AI replies, no message content is ever sent to
-any AI provider.</p>
+<p>Supported choices include OpenAI, Google Gemini, Anthropic Claude and a user-configured OpenAI-compatible endpoint. Requests go directly from your device to that endpoint. A connection test sends a short test prompt; model discovery also contacts the selected provider using your key.</p>
+<p>Message content can include names, numbers, location text or other personal information. The App does not remove every sensitive detail before sending AI context. Review your prompt, context choice and provider before enabling AI. Do not send content you are not authorized to disclose.</p>
+<p><strong>The provider controls its own logging, retention, deletion and model-training practices.</strong> Choosing an endpoint or supplying your own key does not by itself mean that processing is ephemeral or that data never leaves your device. Check that provider's account settings and privacy terms. You are responsible for API charges.</p>
+<p>AI failure can use saved Text fallback only as configured in the rule's fallback control. Saved Text replies, including disabled entries, can remain stored for later use. Ordinary Text rules do not request AI generation. Imported attachments, Recover history and retained status media are not sent as AI media inputs by the App's text-reply generator.</p>
       </section>
       <section class="card" id="advertising" aria-labelledby="advertising-h">
-        <h2 id="advertising-h"><span class="sec-num">6</span><span>Advertising</span></h2>
-<p>The App is free, and it is paid for by ads served by <strong>Google
-AdMob</strong>. There are three kinds, and there are no others:</p>
+        <h2 id="advertising-h"><span class="sec-num">6</span><span>Advertising and consent</span></h2>
+<p>Scheduler Pro includes Google AdMob advertising: ads within screens, banner ads, app-open ads and interstitial ads at selected transitions. These can include saving or opening schedules/rules, opening Variables or AI provider, selected Settings tools, Recover/Save Status actions and adding a WA Web account. Frequency and send-state guards apply to full-screen ads.</p>
+<p>The Google Mobile Ads SDK's documented data includes:</p>
 <ul>
-<li><strong>ads shown within the Dashboard, Schedule, Auto-reply and
-Settings screens</strong> — drawn in the App’s own style among that
-screen’s content, and each one marked <strong>“Ad”</strong>. There is at
-most one on each of these screens;</li>
-<li><strong>banner ads</strong> — one fixed across the top of the
-<em>Custom Group</em> editor, one fixed across the top of a message’s
-<em>delivery report</em>, and one at the foot of the
-<em>Settings</em> screen, which you only reach by scrolling to the
-end;</li>
-<li>a <strong>full-screen ad</strong>, shown occasionally as you leave a
-screen — after you save a scheduled message or an auto-reply rule, or
-when you open <em>AI provider</em>, <em>Custom Groups</em>,
-<em>Auto-unlock</em> or <em>Backup &amp; restore</em> from Settings. It
-is shown at most once a minute, and <strong>never while a
-scheduled message is being sent.</strong></li>
+  <li>IP address and approximate location inferred from it;</li>
+  <li>advertising ID, app set ID and applicable device/account identifiers;</li>
+  <li>app/ad interactions, such as launches, taps and video views; and</li>
+  <li>diagnostic and performance information, including crash logs, launch time, hang rate and energy usage.</li>
 </ul>
-<p><strong>What is shared.</strong> To select and measure an ad,
-Google’s Mobile Ads SDK reads your device’s <strong>advertising
-ID</strong> and coarse technical information about your device (such as
-device model, operating-system version, language, and coarse
-location inferred from your IP address), and Google may use this to
-personalise ads and to measure their performance. This happens between
-your device and Google. <strong>We do not receive it, and we see nothing
-but an aggregate earnings figure in our own AdMob account.</strong></p>
-<p><strong>What is never shared.</strong> The ad SDK is never given —
-and has no access to — your messages, your recipients, your contacts,
-your attachments, your Custom Groups, your auto-reply rules, your AI API
-key or your device PIN. None of those are sent anywhere except as
-described in §5 and §7.</p>
-<p><strong>If you are in the European Economic Area or the UK</strong>,
-you are asked before any of this happens. Google’s own consent message
-appears the first time you open the App, <strong>no ad is requested
-until you have answered it</strong>, and you can change your answer at
-any time in <strong>Settings → Ad privacy options</strong>.</p>
-<p><strong>Everywhere</strong>, you can reset or delete your advertising
-ID, or opt out of ad personalisation, in your device’s own
-<strong>Settings → Privacy → Ads</strong>. Google’s policy at <a
-href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>
-describes what Google collects when you use apps that use its services,
-and <a href="https://support.google.com/admob/answer/9012903">this AdMob
-page</a> lists the ad technology providers Google may work with.</p>
+<p>Google describes collection and sharing for advertising, analytics and fraud prevention/security. Data handling can depend on SDK version, region, consent, device settings and the advertising services involved. Release 1.26.1 integrates Google Mobile Ads 25.5.0 and Google's User Messaging Platform (UMP) 4.0.0. See <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Google's Mobile Ads data disclosure</a> and <a href="https://policies.google.com/technologies/partner-sites">Google's partner-sites privacy information</a>.</p>
+<p>The App's ad-request code does not add your message text, recipient lists, attachments, API key, device PIN or location-variable fixes to advertising requests. This is different from the technical data processed by the SDK itself.</p>
+<p>Google UMP requests privacy choices where required or offered. The App follows the SDK's consent eligibility before explicit ad initialization and requests. You can revisit available choices in <strong>Settings → Ad privacy options</strong>. Limited or non-personalized ads can still involve technical data for delivery, measurement, diagnostics and security.</p>
+<p>You can also use Android's advertising-ID controls. Resetting or deleting an advertising ID, changing consent or clearing App storage does not itself establish deletion of all information already held by an advertising provider. Provider retention and available deletion controls are described in the provider's policies.</p>
       </section>
       <section class="card" id="google-account-and-drive-backup" aria-labelledby="google-account-and-drive-backup-h">
-        <h2 id="google-account-and-drive-backup-h"><span class="sec-num">7</span><span>Google account and Drive backup</span></h2>
-<p>Drive backup is <strong>optional and off by default.</strong> A fresh
-install backs up nothing and is signed in to nothing. You are offered it
-once at the end of first run, and you can say no; you can turn it on or
-off later in <strong>Settings → Backup &amp; restore</strong>.</p>
-<p>If you sign in and switch it on:</p>
-<ul>
-<li>Your <strong>scheduled messages, auto-reply rules and Custom
-Groups</strong> — and, if you choose, <strong>their attachments</strong>
-— are copied to a <strong>hidden, per-app folder in your own Google
-Drive</strong>, on the frequency you pick (Daily, Weekly or
-Monthly).</li>
-<li>That folder is Drive’s <code>appDataFolder</code>: it does not
-appear in your Drive listing, and other apps cannot see it.</li>
-<li><strong>The only permission the App ever asks Google for is
-<code>drive.appdata</code></strong> — the narrowest scope Google offers
-that can store anything. It <strong>cannot read, list, open or modify
-any other file in your Drive</strong>, and we deliberately do not ask
-for one that could.</li>
-<li><strong>The backup never comes to us.</strong> The App talks to
-<code>googleapis.com</code> directly, with a token issued to your own
-account. There is no server of ours in the path.</li>
-<li>Your account’s <strong>email address, name and profile-photo
-URL</strong> are stored on the device so the App can show which account
-is in use. <strong>No access token is stored</strong> — one is requested
-at the moment it is needed and discarded.</li>
-<li>Your <strong>backup settings</strong> go with it: how often to
-back up, and whether to include attachments. That is all the App’s own
-settings the backup contains; your account, and the time and result of
-the last backup, stay on the device that made them.</li>
-<li><strong>Your AI key and your device PIN are not included in the
-backup</strong>, ever.</li>
-</ul>
-<p><strong>Restoring</strong> merges rather than replaces: nothing
-already on the device is deleted, and an item that has already been
-restored is updated rather than added a second time. A restore also
-applies the backup settings above, but only ever towards backing up
-more: this device keeps whichever backup frequency is more frequent,
-and attachments end up switched on if either this device or the backup
-had them on. Because the device PIN is never backed up, the App reminds
-you after every restore to enter it again in Settings → Auto-unlock when
-locked if you use auto-unlock. Your AI key, if you use AI replies, has
-to be entered again in the same way, in Settings → AI provider.</p>
-<p>You can <strong>sign out</strong>, <strong>switch backup off</strong>,
-or <strong>delete the backup</strong> at any time from Settings → Backup
-&amp; restore, and you can revoke the App’s access to your Drive
-entirely at <a
-href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.
-What is in your Drive is governed by <a
-href="https://policies.google.com/privacy">Google’s privacy
-policy</a>.</p>
+        <h2 id="google-account-and-drive-backup-h"><span class="sec-num">7</span><span>Google account and backups</span></h2>
+<p><strong>App-managed Drive backup is optional.</strong> Sign in with an existing Google account and choose backup options under <strong>Settings → Backup &amp; restore</strong>. Google handles authentication and authorization; the App does not create a separate Scheduler Pro account.</p>
+<p>Drive backup uploads scheduled text, recipients, timing and repeat settings, Auto-reply rules and their supported options, saved reply lists, Custom Groups and backup settings. If you include attachments, it also uploads their file contents. Recipient names/numbers, group names, message filters, ignored-sender choices and other saved rule content may therefore leave the device. Files can contain metadata as well as visible content. The backup also records the App version, backup time and a device manufacturer/model label.</p>
+<p>The App uses Google's <code>drive.appdata</code> scope for a hidden per-app folder in your Drive. That scope does not grant access to the rest of your Drive. Network requests go directly to Google using authorization for your account; UTK Apps does not receive a private copy of the backup.</p>
+<p>Your Google account email, name and profile-photo URL are retained locally to show the selected account. Google's identity components process sign-in/authorization requests under Google's policies. The App does not persist an access token in its preferences.</p>
+<p><strong>Excluded from App Drive backup:</strong> the AI API key, device PIN, recent conversation context, per-sender reply-progress state, Recover history/media, saved status copies and WA Web sessions. Global AI-provider settings are separate from the rule data exported by this backup. After restoring, re-enter secrets and relink browser accounts as needed.</p>
+<p>Restoring merges supported backed-up records and settings with local records. Turning backup off or signing out stops future App backup activity but does not delete an existing cloud backup. Use <strong>Delete backup</strong> in Backup &amp; restore to remove the App-managed backup; revoke Drive authorization through <a href="https://myaccount.google.com/permissions">your Google account permissions</a> when desired.</p>
+<h3>Android system backup is separate</h3>
+<p>The App also enables Android's normal backup/device-transfer mechanism for eligible data, subject to device settings and platform limits. Schedules, selected recipients, ordinary databases/preferences and eligible files may participate even when App-managed Drive backup is off. The encrypted key/PIN store, Recover's private no-backup storage, retained status storage, and WA Web account/session storage are excluded by their storage location or backup rules.</p>
+<p>Manage system backups in your device's backup settings. Deleting an App-managed Drive backup does not delete a separate Android system backup. Clearing storage or uninstalling does not remove cloud backups, and restoring a backup can bring eligible data back.</p>
       </section>
       <section class="card" id="accessibility-service-what-it-does-and-does-not-do" aria-labelledby="accessibility-service-what-it-does-and-does-not-do-h">
-        <h2 id="accessibility-service-what-it-does-and-does-not-do-h"><span class="sec-num">8</span><span>Accessibility Service — what it does and does not do</span></h2>
-<p>The App includes an Android Accessibility Service (<code>Scheduler
-Pro — Send action</code>). Android requires us to be explicit about it,
-and we want to be.</p>
-<p><strong>What it is used for, and only this:</strong></p>
-<ol type="1">
-<li><strong>Tapping the “Send” button inside WhatsApp.</strong> WhatsApp
-provides no API for another app to send a message on your behalf. At the
-scheduled time the App opens the correct chat using an official
-<code>wa.me</code> link, and the Accessibility Service performs that
-single tap. It then observes whether WhatsApp reacted, so the App can
-report honestly whether the message went.</li>
-<li><strong>Selecting a group chat</strong> from WhatsApp’s own chat
-picker, when sending to a group.</li>
-<li><strong>Entering a PIN</strong> — only if you have enabled
-auto-unlock (§10). This covers your device’s lock screen and WhatsApp’s
-own App Lock prompt.</li>
-</ol>
-<p><strong>What it does not do:</strong></p>
-<ul>
-<li>It does <strong>not</strong> read, collect, store, log or transmit
-the contents of your conversations.</li>
-<li>It does <strong>not</strong> send anything about the screens it
-reads to us, to an advertiser, or to anyone else.</li>
-<li>It reads screen content only while a send you scheduled is actively
-in progress.</li>
-</ul>
-<p><strong>On its scope.</strong> The service is deliberately
-<strong>not restricted to WhatsApp alone</strong>, because auto-unlock
-has to interact with your device’s lock screen and the system credential
-prompt, which are not part of WhatsApp. This is why the service can
-technically observe other screens. It is used exclusively for the
-purposes listed above, and you can revoke it at any time in
-<strong>Settings → Accessibility</strong>, at which point the App can no
-longer send anything.</p>
+        <h2 id="accessibility-service-what-it-does-and-does-not-do-h"><span class="sec-num">8</span><span>Accessibility service</span></h2>
+<p>The sending Accessibility service performs user-configured actions in Regular WA, WA Copy and WA Business. It can navigate to the intended chat, search or select a recipient/group, choose an attachment through Android's document picker, fill the configured message or caption, tap Send and inspect the resulting UI to assess the attempt. Eligible Auto-reply fallback sends can use the same sending mechanism.</p>
+<p>During those operations it reads relevant screen information, including chat titles, recipient-search results, displayed phone numbers used for verification, compose/caption text and control labels/state. Compose-field checks help avoid overwriting an unrelated draft. During an explicit WA Copy recipient selection, it captures the opened chat title as your selected recipient; that title may be a name or a displayed number.</p>
+<p>Saved recipient details can be included in optional backups. Text and attachments are handed to the selected messaging app to send to your chosen recipients. The service does not provide a bulk conversation-history export or a publisher-facing screen-recording feed. Incoming Auto-reply/Recover notifications are handled by the separate notification listener described below.</p>
+<p>If you enable auto-unlock, Accessibility also interacts with supported lock-screen/native credential controls using the PIN you supplied. Its technical scope includes system screens and document-picker controls, so it is not restricted solely to a WA package. The implementation gates its work to an armed send or explicit recipient-selection session.</p>
+<p>The App does not use Accessibility-derived recipient or compose-field data to populate advertising requests or a publisher analytics service. You can revoke the service in Android Accessibility settings. Features that depend on UI automation then stop working; notification-based reply routes and other independent features depend on their own permissions.</p>
       </section>
       <section class="card" id="notification-access-what-auto-reply-reads" aria-labelledby="notification-access-what-auto-reply-reads-h">
-        <h2 id="notification-access-what-auto-reply-reads-h"><span class="sec-num">9</span><span>Notification access — what auto-reply reads</span></h2>
-<p>The App includes a Notification Listener Service, used
-<strong>only</strong> if you want auto-replies.</p>
-<ul>
-<li>It inspects <strong>WhatsApp notifications only.</strong>
-Notifications from other apps are ignored.</li>
-<li>From a WhatsApp notification it reads the <strong>sender’s name (or
-the group’s title)</strong> and the <strong>message text</strong>, to
-decide whether one of your rules should answer.</li>
-<li>It also records a group chat’s <strong>title</strong> so that group
-can appear in the recipient picker. WhatsApp does not let apps read your
-list of groups, so this is the only way a group becomes selectable.</li>
-<li>That text is processed <strong>on your device</strong>. It is not
-sent anywhere — with one exception you control: if a matching rule uses
-<strong>AI</strong>, the incoming message is sent to your configured AI
-provider so a reply can be generated (§5). It is never sent to an
-advertiser.</li>
-<li>Replies are delivered through the notification’s own reply action,
-or by the send mechanism in §8.</li>
-</ul>
-<p>Auto-reply also depends on WhatsApp being configured to show message
-content in notifications. That is a WhatsApp setting, not ours.</p>
-<p>You can revoke notification access at any time in your system
-notification-access settings.</p>
+        <h2 id="notification-access-what-auto-reply-reads-h"><span class="sec-num">9</span><span>Notification access and Auto-reply</span></h2>
+<p>With notification access enabled, the App examines supported incoming notifications from Regular WA, WA Copy and WA Business. It can read sender/chat names, available numbers or identifiers, message text, timestamps, account/profile metadata and supported missed-call indicators. Other apps' notifications are not used as Auto-reply inputs.</p>
+<p>The information is used to match your message/sender filters, ignored senders, active/expiry times, device conditions and per-sender limits; maintain reply selection/progress; and issue the Text or AI response you configured. Missed-call rules use notification metadata, not a recording of the call or unrestricted phone-call-log access.</p>
+<p>Recent received text and successful reply text can be retained locally for rule processing and optional AI context. A group/chat title may also be saved so you can choose that destination later. Saved rules, prefixes, targets and disabled reply content can enter optional backups even when a rule is not currently enabled.</p>
+<p>Text replies prefer the notification's own Reply action. Eligible Regular WA/WA Business cases can use a UI sending fallback; WA Copy requires its verified notification reply route for Auto-reply. AI sends the configured text/context to your provider as described under <a href="#network-use">AI replies</a>. Location variables can include location in the outgoing text and subsequent context.</p>
+<p>Notification access also supports <a href="#recover">Recover</a> and related local media checks when those features are enabled. Recover history is separate from AI conversation context. Notification content must be available for message-based rules; enabling lock-screen message previews is not required by Scheduler Pro. You can revoke notification access in Android settings.</p>
       </section>
       <section class="card" id="your-device-pin-if-you-enable-auto-unlock" aria-labelledby="your-device-pin-if-you-enable-auto-unlock-h">
-        <h2 id="your-device-pin-if-you-enable-auto-unlock-h"><span class="sec-num">10</span><span>Your device PIN, if you enable auto-unlock</span></h2>
-<p>Auto-unlock is <strong>optional and off by default.</strong> You must
-switch it on and enter your PIN yourself.</p>
-<p>If you do:</p>
-<ul>
-<li>The PIN is stored <strong>encrypted</strong>, using
-<code>EncryptedSharedPreferences</code> backed by the <strong>Android
-Keystore</strong>, so the key protecting it is held by your device’s
-hardware-backed keystore.</li>
-<li>It is <strong>never transmitted anywhere.</strong> Not to us — we
-have no servers — and not to any third party, advertiser included.</li>
-<li>It is <strong>excluded from Android backup, from device-to-device
-transfer, and from the App’s Drive backup</strong> (§3, §7).</li>
-<li>It is decrypted only in the moment immediately before a scheduled
-send, to type on the lock screen, and it is used for nothing else.</li>
-<li>You can delete it at any time: <strong>Settings → Auto-unlock →
-Remove Stored PIN</strong>, or by clearing the App’s storage.</li>
-</ul>
-<p><strong>We want to be plain about the trade-off.</strong> Storing a
-device PIN on the device is inherently sensitive. Encrypted or not,
-someone who has your <em>unlocked</em> phone and opens this App is in a
-position to rely on that stored PIN. The App discloses this in-app
-before you enable the feature, and the feature exists only because
-scheduled sending on a locked phone is impossible without it. If that
-trade-off is not acceptable to you, leave auto-unlock off — every other
-feature works without it.</p>
+        <h2 id="your-device-pin-if-you-enable-auto-unlock-h"><span class="sec-num">10</span><span>Your PIN and optional auto-unlock</span></h2>
+<p>Auto-unlock is optional. If you enable it and supply a PIN, the App stores it in encrypted preferences protected through Android Keystore. Security properties depend on the device and Android implementation; the App does not guarantee hardware-backed protection on every device.</p>
+<p>The sending automation uses the saved value locally with supported lock-screen/native authentication controls. The implementation does not upload the PIN to the publisher, AI providers or the advertising SDK, and its encrypted store is excluded from Android cloud backup, device transfer and App Drive backup.</p>
+<p>You can remove it under <strong>Settings → Auto-unlock → Remove Stored PIN</strong>. Clearing App storage also removes it. A restore does not restore the PIN. Device security, native authentication, App Lock and manufacturer restrictions can still require your intervention.</p>
       </section>
       <section class="card" id="voice-typing-and-the-microphone" aria-labelledby="voice-typing-and-the-microphone-h">
-        <h2 id="voice-typing-and-the-microphone-h"><span class="sec-num">11</span><span>Voice typing and the microphone</span></h2>
-<p>Voice typing is optional. When you tap the microphone in the App’s
-own message box, the App uses <strong>Android’s own speech
-recognition</strong> to turn what you say into text in that field.</p>
-<ul>
-<li>The App does not record, save or upload audio. It receives text back
-from the recognizer, puts it in the field you are filling in, and keeps
-nothing of it.</li>
-<li><strong>Where recognition happens is the device’s decision, not
-ours.</strong> If your device has an on-device recognition model, it
-stays on the device — the App asks for on-device recognition where it is
-available. If it does not, Android’s recognizer (usually Google’s) may
-send the audio to its own servers for transcription, exactly as your
-keyboard’s microphone key does. That processing is governed by your
-device or recognizer provider’s privacy policy.</li>
-<li>The microphone is used <strong>only while one of the App’s own
-editors is on screen and you have tapped the microphone.</strong> The
-App has no background listening of any kind.</li>
-<li>If you never tap the microphone, the permission is never requested
-and nothing is recorded.</li>
-</ul>
+        <h2 id="voice-typing-and-the-microphone-h"><span class="sec-num">11</span><span>Voice typing, microphone and camera</span></h2>
+<p>When you tap a microphone control in an editor and grant permission, the App asks Android's configured speech-recognition service to convert speech to text. The provider can be Google or another service selected on the device. The App receives recognized text and inserts it into the field; if you save that field, normal message/rule storage, backup and sending rules apply.</p>
+<p><strong>Recognition is not guaranteed to stay on-device.</strong> The App requests an offline preference where available, but the recognizer may use network processing and the App can retry online. Audio may be transmitted to the recognition provider for transcription. That provider controls its processing, retention and available deletion/consent settings. See <a href="https://developer.android.com/reference/android/speech/SpeechRecognizer">Android's speech-recognition documentation</a> and, when Google is the provider, <a href="https://policies.google.com/privacy">Google's privacy policy</a>.</p>
+<p>The App's dictation controller does not create a separate stored audio recording; this does not mean the recognition provider never receives or retains audio. The controller runs for your active editor session and is stopped/disposed when that session ends. There is no general background-listening feature.</p>
+<p>Audio files you deliberately attach are separate from dictation and can be sent or backed up like other attachments. WA Web can also request microphone/camera access when you choose voice notes, calls or camera features in its client. Those streams and media are handled by WA services, subject to its policies and the permissions you grant.</p>
+      </section>
+      <section class="card" id="recover" aria-labelledby="recover-h">
+        <h2 id="recover-h"><span class="sec-num">12</span><span>Recover: captured chats and media</span></h2>
+<p>Recover is optional. With capture enabled and notification access granted, the App retains supported incoming WA notification text, sender/chat details and available notification pictures in a separate local history. It can show content captured before a sender deletes a message; it cannot retrieve unseen historical messages or hidden notification content.</p>
+<p>For Photos, Videos, GIFs, Documents, Audio, Voice Notes and Stickers, the App uses folders you explicitly grant through Android's folder picker. It creates private copies of supported downloaded files. Folder grants persist until revoked. The App can watch folder changes and perform local fallback/background checks while Android allows the relevant components to run.</p>
+<p>Recover's folder-media entries become visible after a successful listing shows the source is missing; local moves or deletions can also cause this. A removed notification alone does not prove that a sender deleted a message. Folder media are not automatically attributed to a particular chat.</p>
+<p>Recover history, its opt-in and its private media are stored separately, excluded from App/Android backups and not supplied to the AI reply generator. They remain until you delete them. Turning capture off stops future capture but does not clear existing copies. Use Recover's individual delete/clear controls to remove private copies. Clearing a Recover section does not delete the original WA files.</p>
+<p>If you share or export a recovered item, the selected destination app or storage location receives that content. Exported copies have their own retention and are not removed by deleting the private Recover copy.</p>
+      </section>
+      <section class="card" id="save-status" aria-labelledby="save-status-h">
+        <h2 id="save-status-h"><span class="sec-num">13</span><span>Save Status</span></h2>
+<p>With the folder access you choose, Save Status reads viewed photo/video status caches for supported Regular WA and WA Business storage. It retains private copies locally so they can remain available after the source cache disappears. Private retained copies are excluded from backup.</p>
+<p>Downloading or optional auto-save creates separate copies in the device Gallery. Optional alerts/auto-save use local monitoring, a foreground service with a notification and periodic fallback checks; Android can pause or delay background activity. These checks do not themselves upload the files to a publisher server.</p>
+<p>You can revoke folder access and turn off auto-save or alerts. Private copies, Saved/Gallery files and originals are distinct: deleting one does not necessarily delete the others. Gallery/exported files remain until removed from the Gallery or destination storage, including after clearing App storage or uninstalling.</p>
+<p>Sharing or reposting passes the selected content to the destination you choose. That destination's terms and retention apply. Save Status does not give access to status content the device has not downloaded or to protected storage that Android has not made available.</p>
+      </section>
+      <section class="card" id="wa-web" aria-labelledby="wa-web-h">
+        <h2 id="wa-web-h"><span class="sec-num">14</span><span>WA Web and linked accounts</span></h2>
+<p>WA Web loads the official WA Web client from <code>https://web.whatsapp.com/</code> inside separate browser profiles. Linking with QR code or phone-number pairing connects an existing WA account. Messages, recipient/account details, uploaded files, voice notes and calls you use in that client communicate directly with WA services.</p>
+<p>Browser profiles retain cookies, linked-session information and other web storage on the device to keep accounts separate and signed in. The App also keeps local account labels and selection settings. The account list and linked-session storage are excluded from App backup and Android backup/device transfer; link accounts separately on each device.</p>
+<p>The App controls its WebView container, applies origin/profile and media-permission checks, and uses limited page scripts for sign-in readiness, layout, media lifecycle and supported downloads. It is not merely an unrestricted general-purpose browser. WA determines the web client's service-side processing, security and retention under its own terms.</p>
+<p>File uploads use the system picker. Camera and microphone permissions are requested for the web features you choose. Browser media is stopped when the profile becomes inactive. The optional Web lock uses Android's screen lock; the App does not collect that lock credential through the Web lock prompt.</p>
+<p>Remove an account in WA Web options to remove its App-managed profile, and use <strong>WA → Linked devices</strong> to unlink it from the account. Removing a local profile does not delete the WA account, messages already sent, downloaded files or WA's service-side records. See <a href="https://www.whatsapp.com/legal/privacy-policy">WA's privacy policy</a>.</p>
       </section>
       <section class="card" id="other-permissions" aria-labelledby="other-permissions-h">
-        <h2 id="other-permissions-h"><span class="sec-num">12</span><span>Other permissions</span></h2>
+        <h2 id="other-permissions-h"><span class="sec-num">15</span><span>Permissions and notification controls</span></h2>
 <div class="table-wrap"><table>
-<thead>
-<tr class="header">
-<th>Permission</th>
-<th>Why</th>
-</tr>
-</thead>
+<thead><tr><th>Access</th><th>Why it is used</th></tr></thead>
 <tbody>
-<tr class="odd">
-<td data-label="Permission"><code>READ_CONTACTS</code></td>
-<td data-label="Why">To list your contacts in the recipient
-picker. Contact data is read on-device and is never uploaded. Only
-contacts you actually select are stored.</td>
-</tr>
-<tr class="even">
-<td data-label="Permission"><code>RECORD_AUDIO</code></td>
-<td data-label="Why"><strong>Voice typing only.</strong>
-Requested the first time you tap the microphone, never at first run. See
-§11.</td>
-</tr>
-<tr class="odd">
-<td data-label="Permission"><code>POST_NOTIFICATIONS</code></td>
-<td data-label="Why">To tell you the outcome of a send, and to
-show the brief notification Android requires while a send runs.</td>
-</tr>
-<tr class="even">
-<td data-label="Permission"><code>SCHEDULE_EXACT_ALARM</code></td>
-<td data-label="Why">To fire a scheduled message at the minute
-you chose.</td>
-</tr>
-<tr class="odd">
-<td data-label="Permission"><code>RECEIVE_BOOT_COMPLETED</code></td>
-<td data-label="Why">To re-arm your schedules after a restart,
-so nothing is lost to a reboot.</td>
-</tr>
-<tr class="even">
-<td data-label="Permission"><code>VIBRATE</code></td>
-<td data-label="Why">Only for the optional alarm you can attach
-to a message, which rings or vibrates if that message fails to reach
-someone.</td>
-</tr>
-<tr class="odd">
-<td data-label="Permission"><code>REQUEST_IGNORE_BATTERY_OPTIMIZATIONS</code></td>
-<td data-label="Why">Optional. So Android’s power saving does
-not delay a send.</td>
-</tr>
-<tr class="even">
-<td data-label="Permission"><code>SYSTEM_ALERT_WINDOW</code> (“Display
-over other apps”)</td>
-<td data-label="Why">So a scheduled send can bring WhatsApp
-forward while the App is in the background, and so Touch Guard can cover
-the screen during a send.</td>
-</tr>
-<tr class="odd">
-<td data-label="Permission"><code>FOREGROUND_SERVICE</code>,
-<code>FOREGROUND_SERVICE_SPECIAL_USE</code></td>
-<td data-label="Why">For the short-lived service that carries
-out a single send.</td>
-</tr>
-<tr class="even">
-<td data-label="Permission"><code>com.google.android.gms.permission.AD_ID</code></td>
-<td data-label="Why">Added by Google’s Mobile Ads SDK. It is
-how the advertising ID described in §6 is read.</td>
-</tr>
-</tbody>
-</table></div>
-<p>The App also declares that it interacts with the WhatsApp package,
-and queries the device’s speech recognition service — both required by
-Android’s package-visibility rules in order to function.</p>
+<tr><td data-label="Access">Contacts</td><td data-label="Why it is used">Choose recipients and evaluate configured sender filters or eligible missed-call number lookup. Selected contact details can be saved and backed up; contact access is not a promise of on-device-only storage.</td></tr>
+<tr><td data-label="Access">Approximate, precise and background location</td><td data-label="Why it is used">Optional location variables at send/reply time, including while the App is closed. See <a href="#location-variables">location use and consent</a>.</td></tr>
+<tr><td data-label="Access">Microphone and camera</td><td data-label="Why it is used">User-started dictation and permitted WA Web microphone/camera features.</td></tr>
+<tr><td data-label="Access">Notification access</td><td data-label="Why it is used">Incoming supported WA notification processing for Auto-reply, Recover and related feature checks.</td></tr>
+<tr><td data-label="Access">Folder/file access</td><td data-label="Why it is used">System-picker access to selected attachments, Recover folders, viewed status, exports and downloads. Folder grants remain until revoked; the App does not need unrestricted all-files access for these picker-based flows.</td></tr>
+<tr><td data-label="Access">Bluetooth connection access</td><td data-label="Why it is used">Check the optional connected-Bluetooth Auto-reply condition. Other conditions read the relevant charging, screen, sound, DND or Location-enabled state locally.</td></tr>
+<tr><td data-label="Access">Notifications and vibration</td><td data-label="Why it is used">Feature outcomes, recovery/status alerts and required foreground-service notices, plus the optional failure alarm. Settings offers separate per-tab notification and sound choices; Android's own channel/permission controls also apply.</td></tr>
+<tr><td data-label="Access">Exact alarms, boot events and foreground services</td><td data-label="Why it is used">Schedule/re-arm supported work, carry out sends and monitor optional status activity within Android's background restrictions.</td></tr>
+<tr><td data-label="Access">Display over other apps / battery settings</td><td data-label="Why it is used">Supported background-send presentation and Touch Guard, and user-controlled settings intended to reduce background interruptions.</td></tr>
+<tr><td data-label="Access">Advertising identifiers and network access</td><td data-label="Why it is used">Advertising/consent services and the network-enabled features described in this policy. Device and provider privacy controls can affect availability and processing.</td></tr>
+</tbody></table></div>
+<p>Permissions are separate capabilities. You may revoke them in Android settings; features needing them may stop working. Muting Scheduler Pro's own tab notifications does not turn off incoming WA notification access or erase stored data. The App does not request Android SMS or phone-call-log access for missed WA call rules.</p>
       </section>
       <section class="card" id="children" aria-labelledby="children-h">
-        <h2 id="children-h"><span class="sec-num">13</span><span>Children</span></h2>
-<p>The App is not directed at children and should not be used by them.
-It automates another application, can store a device PIN, and shows
-advertising. We do not knowingly collect information from anyone — see
-§4 — and in particular not from children. If you believe a child has
-used the App on your device, clearing the App’s storage removes
-everything it holds.</p>
+        <h2 id="children-h"><span class="sec-num">16</span><span>Children</span></h2>
+<p>Scheduler Pro is not directed at children. It includes advertising, messaging automation and optional integrations with services that have their own age requirements. Use must comply with the age requirements of the messaging and AI services involved.</p>
+<p>If you believe a child has provided personal information through the App or to our support contact, email <a href="mailto:utkapps.dev@gmail.com">utkapps.dev@gmail.com</a> so we can review the request and help with the applicable deletion controls. Clearing local App storage does not by itself remove cloud, exported or provider-held copies.</p>
       </section>
       <section class="card" id="third-party-libraries-and-services" aria-labelledby="third-party-libraries-and-services-h">
-        <h2 id="third-party-libraries-and-services-h"><span class="sec-num">14</span><span>Third-party libraries and services</span></h2>
-<p>The App is built with standard Android and Google open-source
-libraries — AndroidX and Jetpack (Compose, Room, WorkManager, DataStore,
-Security), Dagger Hilt, Kotlin Coroutines, kotlinx.serialization, and
-OkHttp for the requests in §5 and §7. <strong>None of these collect or
-transmit your data on their own.</strong> They are local libraries, not
-services.</p>
-<p>Three Google components <strong>do</strong> talk to Google, and each
-is described above:</p>
+        <h2 id="third-party-libraries-and-services-h"><span class="sec-num">17</span><span>Service providers, security and this website</span></h2>
+<p>Depending on the features you use, data is processed by Google advertising/consent, identity and Drive services; your chosen AI provider; WA services; Android's configured recognition/geocoding providers; and the storage/email/destination apps you choose. These services may process data in countries different from yours. Their own terms describe their retention, security and available privacy controls.</p>
 <ul>
-<li>the <strong>Google Mobile Ads SDK</strong> and the <strong>User
-Messaging Platform</strong> consent library — §6;</li>
-<li><strong>Credential Manager</strong> and Google’s authorization
-library, used only to sign you in and obtain a Drive token — §7;</li>
-<li>Android’s own <strong>speech recognition</strong> service — §11.</li>
+  <li><a href="https://policies.google.com/privacy">Google privacy policy</a> and <a href="https://policies.google.com/technologies/partner-sites">Google services in partner apps</a></li>
+  <li><a href="https://openai.com/policies/privacy-policy/">OpenAI privacy policy</a></li>
+  <li><a href="https://www.anthropic.com/legal/privacy">Anthropic privacy policy</a></li>
+  <li><a href="https://www.whatsapp.com/legal/privacy-policy">WA privacy policy</a>; a custom AI endpoint or non-Google device service has its own policy</li>
 </ul>
-<p>The App integrates <strong>no analytics platform, no crash-reporting
-service and no social SDK.</strong></p>
-<p>The App has no affiliation with WhatsApp LLC or Meta Platforms,
-Inc. It interacts with WhatsApp on your device, as you would, using
-publicly documented links and Android’s own APIs. Your use of WhatsApp
-remains governed by WhatsApp’s terms and privacy policy.</p>
+<p>The App uses Android/Jetpack storage and work APIs, encrypted preferences and HTTPS-based clients for Google Drive and its default AI endpoints. Google documents TLS for its Mobile Ads SDK. The App's encrypted secret store is not an end-to-end encryption guarantee for backups or provider processing. Recognition, geocoding and WA clients manage their own service connections; do not assume that a local/offline preference proves that all processing stays on-device.</p>
+<p>We do not add a separate publisher-operated analytics or crash-reporting backend. This does not exclude the advertising/service diagnostics described above. The App may keep local operational records to show results and diagnose failures. Support receives only what you choose to send; the Contact us draft can include App/Android version and device-brand information, and you can edit it before sending.</p>
+<p>This policy website is hosted on GitHub Pages and loads fonts from Google Fonts. Visiting it sends normal web-request information, such as IP address, to those hosts. This page does not add an advertising SDK, analytics script or custom tracking form. See <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a> and <a href="https://developers.google.com/fonts/faq/privacy">Google Fonts privacy information</a>.</p>
+<p>Scheduler Pro is independently published by UTK Apps and is not affiliated with or endorsed by WhatsApp LLC, Meta Platforms, Google or the AI providers.</p>
       </section>
       <section class="card" id="your-control-and-how-to-reach-us" aria-labelledby="your-control-and-how-to-reach-us-h">
-        <h2 id="your-control-and-how-to-reach-us-h"><span class="sec-num">15</span><span>Your control, and how to reach us</span></h2>
-<p><strong>You can, at any time:</strong></p>
-<ul>
-<li>Delete any scheduled message, auto-reply rule or Custom Group inside
-the App.</li>
-<li>Change your ad consent choice (<strong>Settings → Ad privacy
-options</strong>, where it is offered), and reset or delete your
-advertising ID in your device’s own privacy settings.</li>
-<li>Sign out of Google, switch off Drive backup, or delete the backup
-(<strong>Settings → Backup &amp; restore</strong>), and revoke the App’s
-Drive access in your Google account.</li>
-<li>Remove your stored AI key (<strong>Settings → AI provider → Remove
-key</strong>).</li>
-<li>Remove your stored device PIN (<strong>Settings → Auto-unlock →
-Remove Stored PIN</strong>).</li>
-<li>Revoke the Accessibility Service, notification access, contacts or
-the microphone in your system settings. The App will tell you which
-features stop working, and will not work around it.</li>
-<li>Delete everything at once by clearing the App’s storage or
-uninstalling it.</li>
-</ul>
-<p>Because we hold no data about you, there is nothing for us to export
-or erase on request — a data access or deletion request is satisfied
-entirely by the actions above, on your own device, and by the Google
-controls linked in §6 and §7 for the data those services hold. If you
-are in a jurisdiction granting you such rights (GDPR, UK GDPR, CCPA and
-similar), this is the substance of our answer: we are not a controller
-or processor of your personal data, because we never receive it.</p>
-<p><strong>Contact</strong></p>
-<ul>
-<li>Email: <a href="mailto:utkapps.dev@gmail.com">utkapps.dev@gmail.com</a></li>
-<li>Developer: UTK Apps</li>
-</ul>
-<p>We aim to respond within <strong>5 business days</strong>.</p>
+        <h2 id="your-control-and-how-to-reach-us-h"><span class="sec-num">18</span><span>Your control and data deletion requests</span></h2>
+<div class="request-box">
+<h3>Request deletion without reinstalling the App</h3>
+<p>Email <strong><a href="mailto:utkapps.dev@gmail.com">utkapps.dev@gmail.com</a></strong> with the subject <strong>Scheduler Pro data deletion request</strong>. State what you want deleted and whether it concerns local App data, a Drive backup, support correspondence or another service.</p>
+<p><a class="request-link" href="mailto:utkapps.dev@gmail.com?subject=Scheduler%20Pro%20data%20deletion%20request">Email a data deletion request</a></p>
+<p>You can send a request even if you no longer have the App installed. Provide only the details needed to identify the request. <strong>Do not send your device PIN, passwords, API keys or private chat contents.</strong> If verification is needed, we will ask for proportionate information.</p>
+</div>
+<h3>What we can remove or help you remove</h3>
+<p>We can review and delete personal information you have sent to our support contact, subject to any necessary retention explained below. We do not have remote access to your phone, your private Drive folder or your WA/AI account. For those copies, we will explain the relevant controls or provider request route rather than promise to erase data we cannot access.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Data or copy</th><th>How to delete or control it</th></tr></thead>
+<tbody>
+<tr><td data-label="Data or copy">Schedules, rules, reply content and Custom Groups</td><td data-label="How to delete or control it">Use the App's item-delete controls. Disabling a rule/reply or changing modes retains its saved content.</td></tr>
+<tr><td data-label="Data or copy">All local App data</td><td data-label="How to delete or control it">Clear Scheduler Pro's storage in Android settings or uninstall it. This also removes locally stored keys/PIN, but not external copies or backups.</td></tr>
+<tr><td data-label="Data or copy">Drive backup</td><td data-label="How to delete or control it">Use Settings → Backup &amp; restore → Delete backup. Turning backup off, signing out or revoking authorization stops access/future activity but does not itself erase the existing backup. For an unavailable device, contact us for guidance on Google's app-data/account controls.</td></tr>
+<tr><td data-label="Data or copy">Android system backup</td><td data-label="How to delete or control it">Manage backup and device-transfer data through Android/Google backup settings. It is separate from the App-managed Drive backup and may restore eligible data later.</td></tr>
+<tr><td data-label="Data or copy">Recover history/media</td><td data-label="How to delete or control it">Delete individual entries or clear the relevant Recover section. Turning capture off stops new capture but keeps existing copies; private-copy deletion does not delete original WA files.</td></tr>
+<tr><td data-label="Data or copy">Status, Gallery, downloads and exports</td><td data-label="How to delete or control it">Delete the relevant retained/Saved item and any separate Gallery or destination copy. Uninstalling the App does not remove Gallery/exported files.</td></tr>
+<tr><td data-label="Data or copy">WA Web sessions</td><td data-label="How to delete or control it">Remove the account/profile in WA Web options and unlink it through WA → Linked devices. This does not delete the external WA account or service-side messages.</td></tr>
+<tr><td data-label="Data or copy">AI key, device PIN and permissions</td><td data-label="How to delete or control it">Use AI provider → Remove key and Auto-unlock → Remove Stored PIN; revoke relevant permissions in Android settings. Removing a key does not remove earlier provider requests.</td></tr>
+<tr><td data-label="Data or copy">Advertising, AI, recognition, geocoding or messaging-provider records</td><td data-label="How to delete or control it">Use provider account/privacy controls or contact that provider. Ad privacy options and advertising-ID controls affect future processing but do not prove all earlier records were deleted.</td></tr>
+</tbody></table></div>
+<h3>Retention and response</h3>
+<p>Local schedules, rules and private media normally remain until you delete them; recent conversation text is scheduled for cleanup after seven days, with background timing subject to Android. App-managed backups remain until deleted or replaced by later backup content. Messages delivered to recipients, system backups, exports and service-side records have separate retention and deletion controls.</p>
+<p>We use support correspondence to handle the request and necessary follow-up. If we need to retain some correspondence or records for security, dispute handling or a legal requirement, we will explain what is retained and the reason and applicable retention period when responding. Other providers set their own retention periods; this policy does not promise automatic deletion of all provider data within seven or ninety days.</p>
+<p>We aim to respond to privacy and deletion requests within <strong>five business days</strong>. This is a response target, not a promise that every third-party deletion will be completed in that period. Depending on your location, you may have rights to access, correct, delete or restrict use of personal information. Contact <a href="mailto:utkapps.dev@gmail.com">utkapps.dev@gmail.com</a> to ask about those rights or available controls.</p>
       </section>
       <section class="card" id="changes-to-this-policy" aria-labelledby="changes-to-this-policy-h">
-        <h2 id="changes-to-this-policy-h"><span class="sec-num">16</span><span>Changes to this policy</span></h2>
-<p>If this policy changes we will update the <em>Last updated</em> date
-above and publish the new version at the same URL. Material changes — in
-particular any change to §4, §5, §6, §7 or §14 — will also be noted in
-the app’s release notes, because those are the sections a user has
-relied on.</p>
+        <h2 id="changes-to-this-policy-h"><span class="sec-num">19</span><span>Changes to this policy</span></h2>
+<p>This revision, effective <strong>23 December 2026</strong>, describes release <strong>1.26.1 (96)</strong> and supersedes the policy last updated on 25 September 2026. It updates the descriptions of location variables/background access, Auto-reply rules and multiple replies, Accessibility recipient checks, Recover, Save Status, WA Web, advertising diagnostics, backup scope, voice recognition and deletion requests.</p>
+<p>We will publish later revisions at this URL with an updated date. Material changes to data use will also be explained through an appropriate App or release notice. The App's in-context disclosures and permission choices remain separate from this policy; a policy update does not grant a device permission.</p>
       </section>
     </main>
   </div>
